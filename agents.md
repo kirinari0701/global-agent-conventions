@@ -49,7 +49,8 @@ Apply this routing for every task:
 - Prefer simple, testable interfaces and avoid unnecessary compatibility layers.
 - Do not add keyboard focus outlines, tab-focus rings, or focus halo styles unless the user explicitly asks for them.
 - Do not expose secrets/tokens in output.
-- Do not expose local absolute paths unless explicitly requested.
+- Do not expose local absolute paths, local usernames, private workspace names, or machine-specific details unless the user explicitly requests them.
+- For external/public artifacts such as GitHub issues, PR descriptions, comments, release notes, and cross-repo handoff notes, write only the requirement, observed user impact, and acceptance criteria by default. Do not include local file paths, local repo paths, private project workspace details, or concrete implementation internals unless the user explicitly asks for that level of detail.
 
 ## 5) Frontend Baseline
 
